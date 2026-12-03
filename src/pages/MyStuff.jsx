@@ -5,6 +5,7 @@ import breakingBadImage from "../assets/series/bb.jpg";
 import darkImage from "../assets/series/images (15).jpg";
 import theBoysImage from "../assets/series/the-boys-collage-featuring-starlight-homelander-and-billy-butcher.avif";
 import peakyBlindersImage from "../assets/series/pb.jpg";
+import prisonBreakImage from "../assets/series/pbal.jpg";
 import bajrangiBhaijaanImage from "../assets/movies/bbj.jpg";
 import chhaavaImage from "../assets/movies/chaava.jpg";
 import chhichhoreImage from "../assets/movies/chich.jpg";
@@ -51,6 +52,12 @@ const collections = [
         image: peakyBlindersImage,
         description:
           "Thomas Shelby carries an unmistakable aura. A stylish, old-school crime series.",
+      },
+      {
+        title: "Prison Break",
+        image: prisonBreakImage,
+        description:
+          "A brilliant engineer can still put family first. Michael’s plans are driven by the people he loves—and “Have a little faith, Papi” is a line that sticks with you.",
       },
     ],
   },
